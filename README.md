@@ -4,7 +4,6 @@
 
 > *Construindo aplicações inteligentes — da arquitetura ao deploy, do backend ao LLM.*
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-jvportifolio.vercel.app-0f172a?style=for-the-badge)](https://jvportifolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--vitor--gomes--santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-gomes-santos)
 [![GitHub](https://img.shields.io/badge/GitHub-jvgomeswhatch-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jvgomeswhatch)
 [![Email](https://img.shields.io/badge/Email-joaogomesvitor@hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaogomesvitor@hotmail.com)
