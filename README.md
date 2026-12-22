@@ -136,6 +136,14 @@ E-commerce de streetwear **em produção**, projetado e desenvolvido do zero: vi
 
 `Next.js` `TypeScript` `PostgreSQL` `Supabase` `Mercado Pago` `Melhor Envio` `Cloudflare` `Vercel` `GitHub Actions`
 
+### 🔨 Engenheiro de Software (projeto próprio, em construção) — *Casa Martelo* `AGO/2026 – atual`
+Aplicativo que conecta clientes a prestadores de serviços residenciais, desenvolvido em dupla com um engenheiro de software sênior, com code review e decisões técnicas documentadas. Site no ar e aplicativo **em construção**. 🌐 [casamartelo.com.br](https://casamartelo.com.br)
+
+- **Confiança entre as partes:** projetei a verificação de prestadores por documento e qualificação técnica, com endereço revelado só após o aceite do orçamento
+- **Orçamento comparável:** projetei o orçamento com mão de obra e material separados e o direcionamento de pedidos urgentes por categoria e raio de atendimento
+- **Dados:** modelei pedidos, orçamentos e avaliações, com conversa e reputação dentro da plataforma
+- **Riscos:** mapeei fraude, inadimplência, estorno e **LGPD** antes de cada etapa, cada um com uma garantia obrigatória
+
 ### 👨‍💻 Desenvolvedor Fullstack Freelancer — *Autônomo* `DEZ/2025 – atual`
 Desenvolvimento de aplicações modernas e escaláveis com foco em JavaScript, TypeScript e IA aplicada. Responsável pela arquitetura, infraestrutura e deployment end-to-end. Colaboração com desenvolvedores experientes em decisões técnicas, code review e padrões de desenvolvimento.
 
@@ -153,9 +161,9 @@ Atendimento remoto via AnyDesk para lojas em todo o Brasil — **redução de 20
 
 | Certificação | Emissor | Ano |
 |---|---|---|
-| ☁️ AWS Cloud Practitioner | Amazon Web Services | válido até 2028 |
+| ☁️ AWS Cloud Practitioner | Amazon Web Services | Nov/2025 (válida até Nov/2028) |
 | ☕ Java Fundamentals + Java Foundations | Oracle Academy | 2025 |
-| 🚀 AWS re/Start + IA | Escola da Nuvem | 2025 |
+| 🚀 AWS re/Start + IA | Escola da Nuvem | 2026 |
 | 📊 Google Data Analytics | Coursera | 2025 |
 | 🐍 Python do Básico ao Avançado | Fatec Jundiaí | 2025 |
 | 🏗️ Engenharia de Software | FIAP NANO | 2025 |
