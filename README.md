@@ -125,7 +125,7 @@ Atualmente atuo como **desenvolvedor autônomo**, liderando projetos do conceito
 
 ## 💼 Experiência Profissional
 
-### 🛍️ Fundador e Desenvolvedor Full Stack — *JV.SOURCE* `SET/2026 – atual`
+### 🛍️ Desenvolvedor Full Stack (projeto próprio) — *JV.SOURCE* `SET/2026 – atual`
 E-commerce de streetwear **em produção**, projetado e desenvolvido do zero: vitrine, pagamentos, logística, segurança e painel administrativo. 🌐 [jvsource.com.br](https://jvsource.com.br)
 
 - **Peça única sem reserva:** quem inicia o pagamento ganha prioridade, o banco só confirma o dono após a aprovação financeira, e cobranças duplicadas são **estornadas automaticamente**
@@ -136,7 +136,7 @@ E-commerce de streetwear **em produção**, projetado e desenvolvido do zero: vi
 
 `Next.js` `TypeScript` `PostgreSQL` `Supabase` `Mercado Pago` `Melhor Envio` `Cloudflare` `Vercel` `GitHub Actions`
 
-### 👨‍💻 Desenvolvedor Fullstack Freelancer — *Autônomo* `OUT/2025 – atual`
+### 👨‍💻 Desenvolvedor Fullstack Freelancer — *Autônomo* `DEZ/2025 – atual`
 Desenvolvimento de aplicações modernas e escaláveis com foco em JavaScript, TypeScript e IA aplicada. Responsável pela arquitetura, infraestrutura e deployment end-to-end. Colaboração com desenvolvedores experientes em decisões técnicas, code review e padrões de desenvolvimento.
 
 - Conteinerização com **Docker** e provisionamento em **AWS**
