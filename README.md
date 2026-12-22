@@ -79,47 +79,42 @@ Atualmente atuo como **desenvolvedor autônomo**, liderando projetos do conceito
 
 ## 🚀 Projetos em Destaque
 
-### 🤖 [Agente Meteorológico — LLM com Validação e Fallback Inteligente](https://github.com/jvgomeswhatch/AgenteMetereologico) `2026`
-> Agente de previsão do tempo confiável com mecanismos anti-alucinação, fallback via Regex e memória contextual.
+### 🛰️ [TraceRuntime — Plataforma Distribuída com Observabilidade](https://github.com/jvgomeswhatch/trace-runtime) `2026`
+> Processamento de tarefas de IA em fila, com rastreamento de ponta a ponta e painel em tempo real. Roda 100% local.
 
-**Desafio:** Modelos LLM locais apresentavam risco de alucinação ao consumir dados meteorológicos em tempo real.  
-**Solução:** Agente em Python com Ollama + Llama 3.2, Function Calling, integração Open-Meteo, validação determinística e fallback inteligente. Interface web via Gradio.  
-**Resultado:** Redução de inconsistências nas respostas do LLM e garantia de integridade entre resposta gerada e dados reais da API.
+**Desafio:** Rastrear uma tarefa que passa por API, fila, worker e modelo de IA, e detectar falhas sozinho.  
+**Solução:** API, worker e watchdog independentes em Go, ligados por SQS (LocalStack), runtime de IA em Python, estado em PostgreSQL e rastreamento com OpenTelemetry.  
+**Resultado:** Reprocessamento de mensagens que falharam, 6 cenários de falha simulada, testes de integração e 5 pipelines de CI com varredura de segurança.
 
-`Python` `Ollama` `LLM` `Function Calling` `Gradio` `Prompt Engineering` `Fallback Systems`
+`Go` `Python` `Next.js` `PostgreSQL` `SQS` `Terraform` `OpenTelemetry` `Grafana` `Docker`
 
----
-
-### 🏟️ [IA Scout — Plataforma de Scouting com LLM Local](https://github.com/jvgomeswhatch/SCOUTIA) `2026`
-> Plataforma inteligente de análise de jogadores com IA, sem dependência de APIs pagas.
-
-**Desafio:** Criar sistema de scouting completo com LLM local, limitado a infraestrutura com 16GB RAM.  
-**Solução:** Backend FastAPI + Frontend React/TypeScript + LLMs via Ollama com pipeline de entity resolution, fuzzy matching, feature engineering e decision engine. Autenticação JWT e suíte completa de testes automatizados.  
-**Resultado:** Plataforma com análises automatizadas de contratação, baixo custo operacional e fallback inteligente de modelos.
-
-`Python` `FastAPI` `React` `PostgreSQL` `Ollama` `LLM` `JWT` `Docker` `AI Pipeline`
+🔗 **Repositório:** [github.com/jvgomeswhatch/trace-runtime](https://github.com/jvgomeswhatch/trace-runtime)
 
 ---
 
-### ⚙️ [Event-Driven Microservices Platform](https://github.com/jvgomeswhatch/Event-Drive-Micro-AWS) `2026`
-> Plataforma distribuída de processamento de pedidos com mensageria, observabilidade e tolerância a falhas.
+### ⚙️ [Microsserviços Orientados a Eventos](https://github.com/jvgomeswhatch/Event-Drive-Micro-AWS) `2026`
+> Processamento de pedidos com mensageria, observabilidade e tolerância a falhas, em AWS simulada localmente.
 
-**Desafio:** Simular arquitetura distribuída AWS localmente para estudo avançado de sistemas orientados a eventos.  
-**Solução:** 4 microserviços em Go integrados via SNS/SQS com LocalStack e Terraform, implementando idempotência, DLQ, correlation ID e observabilidade com Loki/Grafana.  
-**Resultado:** Processamento assíncrono resiliente com rastreamento completo de requisições e infraestrutura totalmente automatizada.
+**Desafio:** Praticar arquitetura distribuída da AWS sem custo de nuvem.  
+**Solução:** 4 microsserviços em Go (pedido, pagamento, estoque e notificação) integrados por SNS e SQS, com LocalStack e Terraform.  
+**Resultado:** Consumidores idempotentes, DLQ para mensagens com erro, correlation ID entre os serviços e logs centralizados em Loki e Grafana.
 
-`Go` `Microservices` `Terraform` `Docker` `SNS` `SQS` `DynamoDB` `Loki` `Grafana`
+`Go` `SNS` `SQS` `DynamoDB` `Terraform` `Docker` `React` `Loki` `Grafana`
+
+🔗 **Repositório:** [github.com/jvgomeswhatch/Event-Drive-Micro-AWS](https://github.com/jvgomeswhatch/Event-Drive-Micro-AWS)
 
 ---
 
-### 🌩️ [WeatherSOS — Plataforma Serverless para Desastres Naturais](https://github.com/jvgomeswhatch) `2025`
-> Aplicação de suporte emergencial com alta disponibilidade e escalabilidade automática.
+### 🏟️ [IA Scout — Análise de Jogadores com IA Local](https://github.com/jvgomeswhatch/SCOUTIA) `2026`
+> Aplicação full stack que cruza dados do FIFA 23 e do FBref para avaliar contratações, sem APIs pagas.
 
-**Desafio:** Suportar picos críticos de acesso em cenários de desastres naturais com simplicidade operacional.  
-**Solução:** Arquitetura serverless e event-driven na AWS com Lambda, VPC, múltiplas Availability Zones e subnets públicas/privadas.  
-**Resultado:** Redução da complexidade operacional, maior resiliência e escalonamento automático em alta demanda.
+**Desafio:** Cruzar bases com nomes diferentes para o mesmo jogador e rodar um LLM em máquina com 16 GB de RAM.  
+**Solução:** API em FastAPI, frontend em React e TypeScript, fuzzy matching em 4 camadas e LLM local via Ollama com fallback.  
+**Resultado:** Relatório com índice de encaixe e recomendação, login com refresh token, cache de perfis e testes automatizados.
 
-`AWS` `Lambda` `Serverless` `Event-Driven` `VPC` `High Availability`
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Ollama` `JWT` `Docker`
+
+🔗 **Repositório:** [github.com/jvgomeswhatch/SCOUTIA](https://github.com/jvgomeswhatch/SCOUTIA)
 
 ---
 
